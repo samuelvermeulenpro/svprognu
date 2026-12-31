@@ -1,6 +1,6 @@
 # SVPROGNU
 
-Système d'exploitation 64 bits - 100% GNU basé sur Debian 13 (Trixie)
+Système d'exploitation GNU/Linux 64 bits basé sur Debian 13 (Trixie)
 
 * Bureau XFCE 4.20, écran de connexion LightDM
 * Thème SVPro : démarrage Plymouth, menus GRUB / isolinux, fond d'écran et écran de connexion
