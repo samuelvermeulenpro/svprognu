@@ -8,8 +8,8 @@
 set -e
 
 ISO="live-svprognu-trixie_amd64.iso"
-ISO_URL="https://dl.vermeulen.pro/download.php?s=a787ad7475d093d4c035d0be6f46bd4e0c07eb57"
-SUM_URL="https://dl.vermeulen.pro/download.php?s=86696b34890a3bf7801ae78c6e4f2fa777777906"
+ISO_URL="https://dl.svpro.fr/download.php?s=4b9ea41fcb197a764e815d70a9f5268c9c59231e"
+SUM_URL="https://dl.svpro.fr/download.php?s=0a47f1b9401b231e71a60a197cd535f2c8c793f2"
 
 usage() {
 	echo "Usage : $0 [-r] [-d /dev/sdX] [-y]"
